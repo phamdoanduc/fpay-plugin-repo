@@ -1,0 +1,8 @@
+description = "Tạo và kiểm thử Webhook HMAC-SHA256 của Fpay.vn với chống replay và chống cộng trùng"
+prompt = """
+Hãy thiết kế hoặc rà soát endpoint nhận Webhook thanh toán Fpay.vn cho dự án hiện tại:
+1. Gọi `docs_read` (`topic: "webhooks"`) và `generate_integration_code` để lấy chuẩn mới nhất cho framework của dự án (`fpay_native`, `sepay`, `casso_v1`, `casso_v2`, `payos`).
+2. Bắt buộc đọc raw HTTP body trước khi parse JSON, so sánh chữ ký constant-time (`X-Fpay-Signature`), chặn replay quá 300 giây, và dùng `UNIQUE(transaction_id)` trong giao dịch DB nguyên tử.
+3. Dùng `verify_webhook_signature` nếu người dùng cung cấp payload/chữ ký mẫu để kiểm tra trực tiếp.
+{{args}}
+"""

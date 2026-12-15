@@ -1,0 +1,35 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "fpay",
+  "displayName": "Fpay.vn",
+  "version": "1.2.0",
+  "description": "Vietnam 78-bank NAPAS 247 & multi-chain USDT payment reconciliation, self-hosted QR engine, HMAC-SHA256 webhooks, and Cloud Cron (11 MCP tools, OAuth 2.1).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Tạo mã QR chuyển khoản MBBank 150.000đ nội dung DH1024 và xem trước ngay bằng Fpay QR Studio",
+    "Viết code nhận và xác thực Webhook HMAC-SHA256 của Fpay.vn cho Next.js hoặc Laravel",
+    "Kiểm tra tài khoản Fpay.vn, hướng dẫn nạp số dư hoặc tích hợp đối soát VietinBank iPay 3s & USDT BEP-20"
+  ],
+  "author": {
+    "name": "Fpay.vn",
+    "url": "https://pay.netz.vn"
+  },
+  "homepage": "https://pay.netz.vn/plugin",
+  "repository": "https://github.com/phamdoanduc/fpay-plugin-repo",
+  "license": "MIT",
+  "keywords": [
+    "fpay",
+    "vietnam",
+    "payments",
+    "napas",
+    "qr",
+    "webhooks",
+    "mbbank",
+    "vietcombank",
+    "vietinbank",
+    "usdt",
+    "bep20",
+    "mcp",
+    "oauth"
+  ]
+}

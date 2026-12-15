@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "fpay": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://pay.netz.vn/mcp"
+      ]
+    }
+  }
+}

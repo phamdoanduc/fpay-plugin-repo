@@ -1,0 +1,8 @@
+description = "Tạo mã QR chuyển khoản NAPAS 247 (78 ngân hàng) hoặc QR USDT đa chuỗi tự chủ của Fpay.vn"
+prompt = """
+Hãy gọi công cụ MCP `generate_qr` của Fpay.vn để tạo mã QR thanh toán tự chủ (`https://pay.netz.vn/qr/...`) cho yêu cầu sau:
+1. Nếu chưa rõ mã ngân hàng/BIN (78 ngân hàng NAPAS 247 hoặc 8 chuỗi crypto BEP20/TRC20/ARB/POLYGON/SOL/TON/LTC/BTC), hãy gọi `list_banks` trước.
+2. Trả về URL ảnh QR tự chủ, thẻ `<img>` với nhãn `QR chuyển khoản NAPAS 247` (hoặc `QR thanh toán USDT`), và chuỗi EMVCo CRC16. Không bao giờ dùng tên miền ảnh QR bên thứ ba.
+3. Nếu người dùng muốn nạp tiền vào ví Fpay.vn của chính họ, hãy gọi `deposit_info` để hiển thị hướng dẫn nạp chính thức.
+{{args}}
+"""

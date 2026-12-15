@@ -1,0 +1,40 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "fpay",
+  "displayName": "Fpay.vn",
+  "version": "1.2.0",
+  "publisher": "fpay",
+  "category": "Developer Tools",
+  "description": "Vietnam 78-bank NAPAS 247 & multi-chain USDT payment reconciliation, self-hosted QR engine, HMAC-SHA256 webhooks, and Cloud Cron (11 MCP tools, OAuth 2.1).",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "Fpay.vn",
+    "email": "support@pay.netz.vn",
+    "url": "https://pay.netz.vn"
+  },
+  "homepage": "https://pay.netz.vn/plugin",
+  "repository": "https://github.com/phamdoanduc/fpay-plugin-repo",
+  "license": "MIT",
+  "keywords": [
+    "fpay",
+    "vietnam",
+    "payments",
+    "napas",
+    "qr",
+    "webhooks",
+    "mbbank",
+    "vietcombank",
+    "vietinbank",
+    "usdt",
+    "bep20",
+    "mcp",
+    "oauth"
+  ],
+  "rules": "./platforms/cursor/",
+  "skills": "./skills/",
+  "mcpServers": {
+    "fpay": {
+      "url": "https://pay.netz.vn/mcp"
+    }
+  }
+}

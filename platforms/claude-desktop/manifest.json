@@ -1,0 +1,69 @@
+{
+  "manifest_version": "0.4",
+  "name": "fpay",
+  "display_name": "Fpay.vn",
+  "version": "1.2.0",
+  "description": "Vietnam 78-bank NAPAS 247 & multi-chain USDT payment reconciliation, self-hosted QR engine, HMAC-SHA256 webhooks, and Cloud Cron (11 MCP tools).",
+  "long_description": "Official Fpay.vn Claude Desktop Extension (v1.2.0). Connects directly to the Fpay.vn Streamable HTTP MCP Server (https://pay.netz.vn/mcp) with 11 tools: 7 public tools work immediately with zero authentication (docs_search, docs_read, check_health_and_plans, list_banks, generate_qr with EMVCo CRC16, generate_integration_code for 7 frameworks, verify_webhook_signature), plus 4 optional authenticated merchant tools (whoami, deposit_info, get_transactions, verify_payment) unlocked by providing a scoped AI Token (fp_mcp_...) from https://pay.netz.vn/mcp/permissions. Read-only payment reconciliation only — outbound transfers, withdrawals, password changes, and 2FA changes are permanently excluded.",
+  "author": {
+    "name": "Fpay.vn",
+    "email": "support@pay.netz.vn",
+    "url": "https://pay.netz.vn"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phamdoanduc/fpay-plugin-repo"
+  },
+  "homepage": "https://pay.netz.vn/plugin",
+  "documentation": "https://pay.netz.vn/llms-full.txt",
+  "support": "https://pay.netz.vn/plugin",
+  "icon": "assets/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "fpay",
+    "vietnam",
+    "payments",
+    "napas",
+    "qr",
+    "webhooks",
+    "mbbank",
+    "vietcombank",
+    "vietinbank",
+    "usdt",
+    "bep20",
+    "mcp"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.mjs"
+      ],
+      "env": {
+        "FPAY_MCP_TOKEN": "${user_config.mcp_token}",
+        "FPAY_MCP_URL": "https://pay.netz.vn/mcp"
+      }
+    }
+  },
+  "user_config": {
+    "mcp_token": {
+      "type": "string",
+      "title": "Fpay.vn Scoped AI Token (Optional)",
+      "description": "Optional scoped AI Token (fp_mcp_...) from https://pay.netz.vn/mcp/permissions (or gateway X-Fpay-Token) to unlock whoami, deposit_info, get_transactions, and verify_payment. Leave blank to use all 7 public tools immediately.",
+      "sensitive": true,
+      "required": false
+    }
+  },
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}

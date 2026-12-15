@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "fpay": {
+      "type": "streamable-http",
+      "url": "https://pay.netz.vn/mcp",
+      "disabled": false,
+      "alwaysAllow": []
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fpay": {
+      "url": "https://pay.netz.vn/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

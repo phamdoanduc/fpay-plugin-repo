@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="fpay-bg" x1="16" y1="0" x2="16" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19202B"/>
+      <stop offset="100%" stop-color="#0F1218"/>
+    </linearGradient>
+    <linearGradient id="fpay-rim" x1="16" y1="0" x2="16" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 4)">
+    <rect x="0.6" y="0.6" width="30.8" height="30.8" rx="9" fill="url(#fpay-bg)" stroke="url(#fpay-rim)" stroke-width="1.2"/>
+    <path d="M9.5 8.5H22.5V11.8H12.9V23.5H9.5V8.5Z" fill="#FFFFFF"/>
+    <rect x="14.4" y="15.2" width="6.8" height="3.1" rx="1.2" fill="#10B981"/>
+    <circle cx="22.9" cy="16.75" r="1.45" fill="#F3C982"/>
+  </g>
+</svg>

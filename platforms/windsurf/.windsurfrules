@@ -1,0 +1,12 @@
+# Fpay.vn Rules for Windsurf (.windsurfrules · v1.2.0)
+
+When working on Fpay.vn (`https://pay.netz.vn`) payment integrations, QR checkout, webhooks, bank polling, USDT BEP-20, or Cloud Cron:
+
+1. **MCP-First Verification:** Call the configured `fpay` MCP server (`serverUrl: "https://pay.netz.vn/mcp"` in `~/.codeium/windsurf/mcp_config.json`, or OAuth 2.1 `https://pay.netz.vn/mcp/oauth`) instead of guessing routes or bank codes. 7 public tools (`docs_search`, `docs_read`, `check_health_and_plans`, `list_banks`, `generate_qr`, `generate_integration_code`, `verify_webhook_signature`) require zero auth; 4 authenticated tools (`whoami`, `deposit_info`, `get_transactions`, `verify_payment`) use `Authorization: Bearer fp_mcp_...` (`https://pay.netz.vn/mcp/permissions`) or `X-Fpay-Token`.
+2. **Hard-Locked Boundaries:** Fpay MCP is strictly read-only reconciliation, QR/code generation, and top-up guidance. Outbound transfers, withdrawals, password/2FA changes, and admin endpoints are permanently excluded.
+3. **Self-Hosted QR Engine Only:** Generate payment QR URLs strictly via `https://pay.netz.vn/qr/{bank}-{accountNo}-{template}.{ext}` or `https://pay.netz.vn/api/v2/qr`. Never hotlink external QR image domains.
+4. **White-Label NAPAS 247 Branding:** Label Vietnamese bank QR codes as `QR chuyển khoản NAPAS 247`, `Fpay QR`, or `EMVCo QR` in UI text, code comments, and docs.
+5. **Constant-Time Raw-Body HMAC Verification:** Read raw request bytes before JSON parsing. For `fpay_native`, validate `X-Fpay-Signature` (`sha256=HMAC-SHA256(secret, "{X-Fpay-Timestamp}.{raw_body}")`) using constant-time comparison and enforce a 300-second timestamp replay window.
+6. **Strict Database Idempotency:** Enforce a `UNIQUE` index on `transactionID` / `reference_code` / `event_id` and credit orders inside a single atomic DB transaction so webhook retries and fallback polling cannot double-credit.
+7. **Zero Hardcoded or Client-Exposed Secrets:** Store `FPAY_MCP_TOKEN`, `FPAY_API_TOKEN`, and `FPAY_WEBHOOK_SECRET` solely in backend `.env` files — never in frontend code, `NEXT_PUBLIC_*`, or Git commits.
+8. **Live Discovery & Legal References:** `https://pay.netz.vn/openapi.json`, `https://pay.netz.vn/llms.txt`, `https://pay.netz.vn/llms-full.txt`, `https://pay.netz.vn/privacy`, `https://pay.netz.vn/terms`.

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "fpay",
+  "version": "1.2.0",
+  "description": "Vietnam 78-bank NAPAS 247 & multi-chain USDT payment reconciliation, self-hosted QR engine, HMAC-SHA256 webhooks, and Cloud Cron (11 MCP tools, OAuth 2.1).",
+  "author": {
+    "name": "Fpay.vn",
+    "email": "support@pay.netz.vn",
+    "url": "https://pay.netz.vn"
+  },
+  "homepage": "https://pay.netz.vn/plugin",
+  "repository": "https://github.com/phamdoanduc/fpay-plugin-repo",
+  "license": "MIT",
+  "keywords": [
+    "fpay",
+    "vietnam",
+    "payments",
+    "napas",
+    "qr",
+    "webhooks",
+    "mbbank",
+    "vietcombank",
+    "vietinbank",
+    "usdt",
+    "bep20",
+    "mcp",
+    "oauth"
+  ],
+  "commands": "./platforms/claude-code/commands/",
+  "skills": "./skills/",
+  "mcpServers": {
+    "fpay": {
+      "type": "http",
+      "url": "https://pay.netz.vn/mcp"
+    }
+  }
+}

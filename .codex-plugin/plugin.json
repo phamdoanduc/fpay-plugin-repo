@@ -1,0 +1,53 @@
+{
+  "name": "fpay",
+  "version": "1.2.0",
+  "description": "Vietnam 78-bank NAPAS 247 & multi-chain USDT payment reconciliation, self-hosted QR engine, HMAC-SHA256 webhooks, and Cloud Cron (11 MCP tools, OAuth 2.1).",
+  "author": {
+    "name": "Fpay.vn",
+    "email": "support@pay.netz.vn",
+    "url": "https://pay.netz.vn"
+  },
+  "homepage": "https://pay.netz.vn/plugin",
+  "repository": "https://github.com/phamdoanduc/fpay-plugin-repo",
+  "license": "MIT",
+  "keywords": [
+    "fpay",
+    "vietnam",
+    "payments",
+    "napas",
+    "qr",
+    "webhooks",
+    "mbbank",
+    "vietcombank",
+    "vietinbank",
+    "usdt",
+    "bep20",
+    "mcp",
+    "oauth"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./platforms/claude-code/.mcp.json",
+  "interface": {
+    "displayName": "Fpay.vn",
+    "shortDescription": "Vietnam Bank & USDT Payment",
+    "longDescription": "Fpay.vn (pay.netz.vn) provides read-only Vietnam bank payment reconciliation across 78 NAPAS 247 banks (MBBank OpenAPI V2 1-2s, VietinBank iPay Native 3s, Vietcombank Native), multi-chain USDT and Watch-Only LTC checkout, self-hosted EMVCo QR generation, 1-Click multi-format HMAC webhooks, and Cloud Cron. Connect via OAuth 2.1 + PKCE (https://pay.netz.vn/mcp/oauth) or Hybrid MCP (https://pay.netz.vn/mcp) with fine-grained scopes at https://pay.netz.vn/mcp/permissions. Outbound bank transfers, withdrawals, password changes, and 2FA disabling are permanently excluded.",
+    "developerName": "Fpay.vn",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://pay.netz.vn/plugin",
+    "privacyPolicyURL": "https://pay.netz.vn/privacy",
+    "termsOfServiceURL": "https://pay.netz.vn/terms",
+    "defaultPrompt": [
+      "Generate a self-hosted MBBank NAPAS 247 QR code for 150000 VND with memo DH1024 on Fpay.vn.",
+      "Write an HMAC-SHA256 Fpay.vn webhook handler for Next.js or Laravel with idempotent crediting.",
+      "Check my Fpay.vn account profile, active plan, and deposit top-up instructions via MCP."
+    ],
+    "brandColor": "#0F1218",
+    "brandColorDark": "#10B981",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

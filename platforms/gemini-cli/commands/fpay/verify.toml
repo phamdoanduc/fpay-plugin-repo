@@ -1,0 +1,8 @@
+description = "Kiểm tra trạng thái thanh toán đơn hàng, thông tin tài khoản Fpay.vn hoặc chữ ký Webhook"
+prompt = """
+Hãy kiểm tra yêu cầu xác minh Fpay.vn sau:
+1. Nếu là xác minh chữ ký Webhook, gọi `verify_webhook_signature` (công khai).
+2. Nếu là đối soát giao dịch / kiểm tra đơn hàng, gọi `verify_payment` hoặc `get_transactions` (yêu cầu OAuth 2.1, `fp_mcp_...` từ https://pay.netz.vn/mcp/permissions hoặc `X-Fpay-Token`).
+3. Nếu là kiểm tra tài khoản/gói cước hoặc nạp số dư, gọi `whoami`, `deposit_info`, hoặc `check_health_and_plans`.
+{{args}}
+"""

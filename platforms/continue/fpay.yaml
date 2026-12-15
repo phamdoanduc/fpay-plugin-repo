@@ -1,0 +1,7 @@
+name: Fpay.vn MCP
+version: 1.2.0
+schema: v1
+mcpServers:
+  - name: Fpay.vn
+    type: streamable-http
+    url: https://pay.netz.vn/mcp

@@ -1,0 +1,9 @@
+# Drop-in Fpay.vn MCP configuration for OpenAI Codex CLI (~/.codex/config.toml)
+# Hybrid endpoint (7 public tools work with zero auth):
+[mcp_servers.fpay]
+url = "https://pay.netz.vn/mcp"
+
+# Optional: switch url to "https://pay.netz.vn/mcp/oauth" for interactive OAuth 2.1 + PKCE login,
+# or attach a scoped AI Token (fp_mcp_... from https://pay.netz.vn/mcp/permissions):
+# [mcp_servers.fpay.http_headers]
+# Authorization = "Bearer fp_mcp_YOUR_SCOPED_TOKEN"

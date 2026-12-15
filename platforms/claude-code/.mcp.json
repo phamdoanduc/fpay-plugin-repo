@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fpay": {
+      "type": "http",
+      "url": "https://pay.netz.vn/mcp"
+    }
+  }
+}

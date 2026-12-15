@@ -1,0 +1,19 @@
+{
+  "name": "fpay",
+  "version": "1.2.0",
+  "description": "Fpay.vn Vietnam 78-bank NAPAS 247 & multi-chain crypto QR engine, payment reconciliation, HMAC webhooks, and Cloud Cron (11 MCP tools).",
+  "contextFileName": "docs/GEMINI.md",
+  "settings": [
+    {
+      "name": "Fpay.vn Scoped AI Token",
+      "description": "Optional scoped AI token (fp_mcp_...) from https://pay.netz.vn/mcp/permissions for account and transaction tools (7 public tools work without a token).",
+      "envVar": "FPAY_MCP_TOKEN",
+      "sensitive": true
+    }
+  ],
+  "mcpServers": {
+    "fpay": {
+      "httpUrl": "https://pay.netz.vn/mcp"
+    }
+  }
+}

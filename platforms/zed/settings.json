@@ -1,0 +1,7 @@
+{
+  "context_servers": {
+    "fpay": {
+      "url": "https://pay.netz.vn/mcp"
+    }
+  }
+}

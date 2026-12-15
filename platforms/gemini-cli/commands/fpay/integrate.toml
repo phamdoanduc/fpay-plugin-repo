@@ -1,0 +1,8 @@
+description = "Tích hợp trọn gói đối soát chuyển khoản ngân hàng NAPAS 247 & USDT BEP-20 bằng Fpay.vn"
+prompt = """
+Hãy tích hợp hệ thống thanh toán tự động Fpay.vn (`v1.2.0`) vào dự án hiện tại:
+1. Gọi `docs_read`, `list_banks`, `check_health_and_plans` và `generate_integration_code` trước khi viết code.
+2. Kết hợp QR tự chủ `https://pay.netz.vn/qr/...` + Webhook HMAC-SHA256 + Fallback polling `GET /api/v2/history/{token}` với `UNIQUE(transaction_id)`.
+3. Giữ toàn bộ token (`FPAY_MCP_TOKEN`, `FPAY_API_TOKEN`, `FPAY_WEBHOOK_SECRET`) trong `.env` phía backend và cập nhật `.env.example`.
+{{args}}
+"""
